@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pub-001",
+    "kind": "publication",
+    "slug": "cennosti-obrazovaniya",
+    "title": "Ценности образования",
+    "summary": "Учебная заметка о целях и ценностях образования.",
+    "body": "СИНТЕТИЧЕСКИЙ УЧЕБНЫЙ ПРИМЕР. Учебная заметка о целях и ценностях образования. Запись предназначена только для разработки и проверки учебной системы.",
+    "author": "Учебный редактор",
+    "topics": [
+      "education",
+      "values"
+    ],
+    "status": "published",
+    "created_at": "2026-08-01T09:00:00Z",
+    "updated_at": "2026-09-15T09:00:00Z",
+    "published_at": "2026-09-01T12:00:00Z",
+    "event_start": null,
+    "event_end": null,
+    "source_url": "",
+    "version": 1
+  },
+  {
+    "id": "pub-001",
+    "kind": "publication",
+    "slug": "istoriya-idey",
+    "title": "История ценностных идей",
+    "summary": "Учебный обзор истории идей и культурной памяти.",
+    "body": "СИНТЕТИЧЕСКИЙ УЧЕБНЫЙ ПРИМЕР. Учебный обзор истории идей и культурной памяти. Запись предназначена только для разработки и проверки учебной системы.",
+    "author": "Учебный редактор",
+    "topics": [
+      "history",
+      "values"
+    ],
+    "status": "published",
+    "created_at": "2026-08-01T09:00:00Z",
+    "updated_at": "2026-09-15T09:00:00Z",
+    "published_at": "2026-09-10T10:00:00+03:00",
+    "event_start": null,
+    "event_end": null,
+    "source_url": "",
+    "version": 1
+  }
+]

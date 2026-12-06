@@ -1,0 +1,108 @@
+test_extra_types (test_import.ImportTests.test_extra_types) ... ok
+test_protocol (test_import.ImportTests.test_protocol) ... 127.0.0.1 - - [05/Dec/2026 13:36:29] "POST /api/login HTTP/1.1" 200 -
+ok
+test_detail_vectors (test_public.Tests.test_detail_vectors) ... 127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items/etika-issledovaniya HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items/event-cennosti HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items/draft-istorii HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items/archived-cennosti HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items/missing-item HTTP/1.1" 404 -
+ok
+test_empty_query (test_public.Tests.test_empty_query) ... ok
+test_empty_source (test_public.Tests.test_empty_source) ... ok
+test_equal_instants (test_public.Tests.test_equal_instants) ... ok
+test_list_vectors (test_public.Tests.test_list_vectors) ... 127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items? HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page=2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page=3&page_size=5 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page=7&page_size=5 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?kind=publication&page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?kind=news&page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?kind=event&page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?topic=education&page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?kind=publication&topic=values&page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?kind=publication&topic=values&page=2&page_size=2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D0%81%D0%9B%D0%9A%D0%90%21%21%21 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D0%B5%D0%BB%D0%BA%D0%B0 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D0%B5%D0%BB%D0%BA%D0%B0+%D0%95%D0%9B%D0%9A%D0%90+%D1%91%D0%BB%D0%BA%D0%B0 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D0%9C%D0%9E%D0%9B%D0%9E%D0%94%D0%95%D0%96%D0%AC HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D0%AD%D0%A2%D0%98%D0%9A%D0%90+%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8&page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D1%86%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&kind=event&topic=education HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=+%E2%80%A6+%E2%80%94+%21%21%21+&page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D0%A1%D0%9A%D0%A0%D0%AB%D0%A2%D0%AB%D0%99%D0%A7%D0%95%D0%A0%D0%9D%D0%9E%D0%92%D0%98%D0%9A HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?q=%D0%A1%D0%9A%D0%A0%D0%AB%D0%A2%D0%AB%D0%99%D0%90%D0%A0%D0%A5%D0%98%D0%92 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page=0 HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page=-1 HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page=1.5 HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page_size=0 HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?page_size=51 HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?kind=article HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /api/items?topic=philosophy HTTP/1.1" 400 -
+ok
+test_long_title (test_public.Tests.test_long_title) ... ok
+test_no_match (test_public.Tests.test_no_match) ... ok
+test_order_independence (test_public.Tests.test_order_independence) ... ok
+test_private_path (test_public.Tests.test_private_path) ... 127.0.0.1 - - [05/Dec/2026 13:36:29] "GET /data/content_seed.json HTTP/1.1" 404 -
+ok
+test_tokens (test_public.Tests.test_tokens) ... ok
+test_access (test_editor.EditorTests.test_access) ... 127.0.0.1 - - [05/Dec/2026 13:36:30] "GET /api/editor HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/items HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/logout HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/items/pub-001/edit HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/items/pub-001/publish HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/items/pub-001/archive HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/items/pub-001/restore HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/login HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/items HTTP/1.1" 403 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/logout HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:30] "POST /api/editor/items HTTP/1.1" 401 -
+ok
+test_cycle_restart (test_editor.EditorTests.test_cycle_restart) ... 127.0.0.1 - - [05/Dec/2026 13:36:31] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "POST /api/editor/items HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "GET /api/items/cycle-test HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "POST /api/editor/items/ca53bc5e3daa1436971be1026e3f4432/edit HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "GET /api/editor HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "POST /api/editor/items/ca53bc5e3daa1436971be1026e3f4432/edit HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "POST /api/editor/items/ca53bc5e3daa1436971be1026e3f4432/publish HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "GET /api/items/cycle-test HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "GET /api/items?page_size=50 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "POST /api/editor/items/ca53bc5e3daa1436971be1026e3f4432/archive HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "GET /api/items/cycle-test HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "GET /api/items/cycle-test HTTP/1.1" 404 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "GET /api/editor HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:31] "POST /api/editor/items/ca53bc5e3daa1436971be1026e3f4432/restore HTTP/1.1" 200 -
+ok
+test_process_restart (test_editor.EditorTests.test_process_restart) ... 127.0.0.1 - - [05/Dec/2026 13:36:32] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:32] "POST /api/editor/items HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 13:36:32] "POST /api/editor/items/4fddb1e499c4311533cd0f8f6a8191ea/publish HTTP/1.1" 200 -
+ok
+test_validation (test_editor.EditorTests.test_validation) ... 127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "GET /api/editor HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "GET /api/editor HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 201 -
+ok
+test_versions (test_editor.EditorTests.test_versions) ... 127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items HTTP/1.1" 201 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items/e4665b8c6fd03ea0eea3c21df930e6be/edit HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items/e4665b8c6fd03ea0eea3c21df930e6be/edit HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items/e4665b8c6fd03ea0eea3c21df930e6be/edit HTTP/1.1" 409 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items/e4665b8c6fd03ea0eea3c21df930e6be/archive HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 13:36:35] "POST /api/editor/items/e4665b8c6fd03ea0eea3c21df930e6be/edit HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 7.992s
+
+OK

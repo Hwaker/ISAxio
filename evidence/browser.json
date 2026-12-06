@@ -1,0 +1,10 @@
+[
+  "State restored from supplied URL parameters: PASS",
+  "Query page reset and full reset: PASS",
+  "Literal script, no script element: PASS",
+  "Ошибка: Источник данных недоступен: PASS",
+  "Исходный каталог пуст: PASS",
+  "Совпадений не найдено: PASS",
+  "Reverse response order: PASS",
+  "320 px no overflow: PASS"
+]

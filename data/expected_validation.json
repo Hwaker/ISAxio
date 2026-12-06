@@ -1,0 +1,402 @@
+{
+  "contract_version": 1,
+  "input": "content_invalid.json",
+  "index_base": 0,
+  "comparison": "Compare the set of (index, id, path, code); order and message wording are not significant. ID_DUPLICATE and SLUG_DUPLICATE are reported only at subsequent occurrences.",
+  "expected_valid": false,
+  "expected_record_count": 34,
+  "expected_error_count": 34,
+  "expected_invalid_record_count": 32,
+  "cases": [
+    {
+      "index": 0,
+      "id": "bad id",
+      "case_id": "id_format"
+    },
+    {
+      "index": 1,
+      "id": "dup-id",
+      "case_id": "duplicate_id_anchor"
+    },
+    {
+      "index": 2,
+      "id": "dup-id",
+      "case_id": "duplicate_id_later"
+    },
+    {
+      "index": 3,
+      "id": "bad-003",
+      "case_id": "slug_format"
+    },
+    {
+      "index": 4,
+      "id": "bad-004",
+      "case_id": "duplicate_slug_anchor"
+    },
+    {
+      "index": 5,
+      "id": "bad-005",
+      "case_id": "duplicate_slug_later"
+    },
+    {
+      "index": 6,
+      "id": "bad-006",
+      "case_id": "blank_title"
+    },
+    {
+      "index": 7,
+      "id": "bad-007",
+      "case_id": "summary_too_long"
+    },
+    {
+      "index": 8,
+      "id": "bad-008",
+      "case_id": "blank_body"
+    },
+    {
+      "index": 9,
+      "id": "bad-009",
+      "case_id": "unknown_kind"
+    },
+    {
+      "index": 10,
+      "id": "bad-010",
+      "case_id": "topics_duplicate_and_unknown"
+    },
+    {
+      "index": 11,
+      "id": "bad-011",
+      "case_id": "unknown_status"
+    },
+    {
+      "index": 12,
+      "id": "bad-012",
+      "case_id": "timestamp_without_offset"
+    },
+    {
+      "index": 13,
+      "id": "bad-013",
+      "case_id": "created_after_updated"
+    },
+    {
+      "index": 14,
+      "id": "bad-014",
+      "case_id": "published_without_date"
+    },
+    {
+      "index": 15,
+      "id": "bad-015",
+      "case_id": "draft_with_date"
+    },
+    {
+      "index": 16,
+      "id": "bad-016",
+      "case_id": "archived_without_date"
+    },
+    {
+      "index": 17,
+      "id": "bad-017",
+      "case_id": "publication_after_update"
+    },
+    {
+      "index": 18,
+      "id": "bad-018",
+      "case_id": "event_without_start"
+    },
+    {
+      "index": 19,
+      "id": "bad-019",
+      "case_id": "event_equal_instants"
+    },
+    {
+      "index": 20,
+      "id": "bad-020",
+      "case_id": "non_event_dates"
+    },
+    {
+      "index": 21,
+      "id": "bad-021",
+      "case_id": "unsafe_source_scheme"
+    },
+    {
+      "index": 22,
+      "id": "bad-022",
+      "case_id": "boolean_version"
+    },
+    {
+      "index": 23,
+      "id": "bad-023",
+      "case_id": "zero_version"
+    },
+    {
+      "index": 24,
+      "id": "bad-024",
+      "case_id": "wrong_author_type"
+    },
+    {
+      "index": 25,
+      "id": "bad-025",
+      "case_id": "missing_summary"
+    },
+    {
+      "index": 26,
+      "id": "bad-026",
+      "case_id": "unknown_field"
+    },
+    {
+      "index": 27,
+      "id": null,
+      "case_id": "non_object"
+    },
+    {
+      "index": 28,
+      "id": "bad-028",
+      "case_id": "empty_topics"
+    },
+    {
+      "index": 29,
+      "id": "bad-029",
+      "case_id": "event_without_end"
+    },
+    {
+      "index": 30,
+      "id": "bad-030",
+      "case_id": "title_too_long"
+    },
+    {
+      "index": 31,
+      "id": "bad-031",
+      "case_id": "body_too_long"
+    },
+    {
+      "index": 32,
+      "id": "bad-032",
+      "case_id": "nonexistent_calendar_date"
+    },
+    {
+      "index": 33,
+      "id": "bad-033",
+      "case_id": "publication_before_creation"
+    }
+  ],
+  "errors": [
+    {
+      "index": 0,
+      "id": "bad id",
+      "path": "/0/id",
+      "code": "ID_FORMAT"
+    },
+    {
+      "index": 2,
+      "id": "dup-id",
+      "path": "/2/id",
+      "code": "ID_DUPLICATE"
+    },
+    {
+      "index": 3,
+      "id": "bad-003",
+      "path": "/3/slug",
+      "code": "SLUG_FORMAT"
+    },
+    {
+      "index": 5,
+      "id": "bad-005",
+      "path": "/5/slug",
+      "code": "SLUG_DUPLICATE"
+    },
+    {
+      "index": 6,
+      "id": "bad-006",
+      "path": "/6/title",
+      "code": "TITLE_BLANK"
+    },
+    {
+      "index": 7,
+      "id": "bad-007",
+      "path": "/7/summary",
+      "code": "SUMMARY_LENGTH"
+    },
+    {
+      "index": 8,
+      "id": "bad-008",
+      "path": "/8/body",
+      "code": "BODY_BLANK"
+    },
+    {
+      "index": 9,
+      "id": "bad-009",
+      "path": "/9/kind",
+      "code": "KIND_ENUM"
+    },
+    {
+      "index": 10,
+      "id": "bad-010",
+      "path": "/10/topics",
+      "code": "TOPICS_DUPLICATE"
+    },
+    {
+      "index": 10,
+      "id": "bad-010",
+      "path": "/10/topics/2",
+      "code": "TOPIC_ENUM"
+    },
+    {
+      "index": 11,
+      "id": "bad-011",
+      "path": "/11/status",
+      "code": "STATUS_ENUM"
+    },
+    {
+      "index": 12,
+      "id": "bad-012",
+      "path": "/12/created_at",
+      "code": "TIMESTAMP_FORMAT"
+    },
+    {
+      "index": 13,
+      "id": "bad-013",
+      "path": "/13/updated_at",
+      "code": "CREATED_AFTER_UPDATED"
+    },
+    {
+      "index": 14,
+      "id": "bad-014",
+      "path": "/14/published_at",
+      "code": "PUBLISHED_AT_REQUIRED"
+    },
+    {
+      "index": 15,
+      "id": "bad-015",
+      "path": "/15/published_at",
+      "code": "DRAFT_PUBLISHED_AT_NOT_NULL"
+    },
+    {
+      "index": 16,
+      "id": "bad-016",
+      "path": "/16/published_at",
+      "code": "ARCHIVED_PUBLISHED_AT_REQUIRED"
+    },
+    {
+      "index": 17,
+      "id": "bad-017",
+      "path": "/17/published_at",
+      "code": "PUBLISHED_AT_OUT_OF_RANGE"
+    },
+    {
+      "index": 18,
+      "id": "bad-018",
+      "path": "/18/event_start",
+      "code": "EVENT_START_REQUIRED"
+    },
+    {
+      "index": 19,
+      "id": "bad-019",
+      "path": "/19/event_end",
+      "code": "EVENT_TIME_ORDER"
+    },
+    {
+      "index": 20,
+      "id": "bad-020",
+      "path": "/20/event_start",
+      "code": "NON_EVENT_START_NOT_NULL"
+    },
+    {
+      "index": 20,
+      "id": "bad-020",
+      "path": "/20/event_end",
+      "code": "NON_EVENT_END_NOT_NULL"
+    },
+    {
+      "index": 21,
+      "id": "bad-021",
+      "path": "/21/source_url",
+      "code": "SOURCE_URL_FORMAT"
+    },
+    {
+      "index": 22,
+      "id": "bad-022",
+      "path": "/22/version",
+      "code": "VERSION_TYPE"
+    },
+    {
+      "index": 23,
+      "id": "bad-023",
+      "path": "/23/version",
+      "code": "VERSION_RANGE"
+    },
+    {
+      "index": 24,
+      "id": "bad-024",
+      "path": "/24/author",
+      "code": "AUTHOR_TYPE"
+    },
+    {
+      "index": 25,
+      "id": "bad-025",
+      "path": "/25/summary",
+      "code": "REQUIRED"
+    },
+    {
+      "index": 26,
+      "id": "bad-026",
+      "path": "/26/extra",
+      "code": "UNKNOWN_FIELD"
+    },
+    {
+      "index": 27,
+      "id": null,
+      "path": "/27",
+      "code": "ITEM_TYPE"
+    },
+    {
+      "index": 28,
+      "id": "bad-028",
+      "path": "/28/topics",
+      "code": "TOPICS_EMPTY"
+    },
+    {
+      "index": 29,
+      "id": "bad-029",
+      "path": "/29/event_end",
+      "code": "EVENT_END_REQUIRED"
+    },
+    {
+      "index": 30,
+      "id": "bad-030",
+      "path": "/30/title",
+      "code": "TITLE_LENGTH"
+    },
+    {
+      "index": 31,
+      "id": "bad-031",
+      "path": "/31/body",
+      "code": "BODY_LENGTH"
+    },
+    {
+      "index": 32,
+      "id": "bad-032",
+      "path": "/32/created_at",
+      "code": "TIMESTAMP_FORMAT"
+    },
+    {
+      "index": 33,
+      "id": "bad-033",
+      "path": "/33/published_at",
+      "code": "PUBLISHED_AT_OUT_OF_RANGE"
+    }
+  ],
+  "valid_control": {
+    "input": "content_seed.json",
+    "expected_valid": true,
+    "expected_record_count": 18,
+    "expected_errors": []
+  },
+  "atomic_import_expectations": {
+    "starting_dataset": "content_seed.json",
+    "candidate_dataset": "content_invalid.json",
+    "result": "rejected",
+    "store_after": "same semantic content as content_seed.json",
+    "partial_write_allowed": false,
+    "auth_store_unchanged": true
+  }
+}

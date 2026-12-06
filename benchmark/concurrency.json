@@ -1,0 +1,115 @@
+{
+  "clients": [
+    {
+      "client": "A",
+      "read_version": 1,
+      "request": {
+        "expected_version": 1,
+        "body": "СИНТЕТИЧЕСКИЙ УЧЕБНЫЙ ПРИМЕР. Учебная заметка о целях и ценностях образования. Запись предназначена только для разработки и проверки учебной системы. A"
+      },
+      "status": 409,
+      "response": {
+        "error": "Запись изменена; обновите список"
+      }
+    },
+    {
+      "client": "B",
+      "read_version": 1,
+      "request": {
+        "expected_version": 1,
+        "body": "СИНТЕТИЧЕСКИЙ УЧЕБНЫЙ ПРИМЕР. Учебная заметка о целях и ценностях образования. Запись предназначена только для разработки и проверки учебной системы. B"
+      },
+      "status": 200,
+      "response": {
+        "id": "pub-001",
+        "kind": "publication",
+        "slug": "cennosti-obrazovaniya",
+        "title": "Ценности образования",
+        "summary": "Учебная заметка о целях и ценностях образования.",
+        "body": "СИНТЕТИЧЕСКИЙ УЧЕБНЫЙ ПРИМЕР. Учебная заметка о целях и ценностях образования. Запись предназначена только для разработки и проверки учебной системы. B",
+        "author": "Учебный редактор",
+        "topics": [
+          "education",
+          "values"
+        ],
+        "status": "published",
+        "created_at": "2026-08-01T09:00:00Z",
+        "updated_at": "2026-09-15T09:00:00Z",
+        "published_at": "2026-09-01T12:00:00Z",
+        "event_start": null,
+        "event_end": null,
+        "source_url": "",
+        "version": 2
+      }
+    }
+  ],
+  "final": {
+    "id": "pub-001",
+    "kind": "publication",
+    "slug": "cennosti-obrazovaniya",
+    "title": "Ценности образования",
+    "summary": "Учебная заметка о целях и ценностях образования.",
+    "body": "СИНТЕТИЧЕСКИЙ УЧЕБНЫЙ ПРИМЕР. Учебная заметка о целях и ценностях образования. Запись предназначена только для разработки и проверки учебной системы. B",
+    "author": "Учебный редактор",
+    "topics": [
+      "education",
+      "values"
+    ],
+    "status": "published",
+    "created_at": "2026-08-01T09:00:00Z",
+    "updated_at": "2026-09-15T09:00:00Z",
+    "published_at": "2026-09-01T12:00:00Z",
+    "event_start": null,
+    "event_end": null,
+    "source_url": "",
+    "version": 2
+  },
+  "noop": {
+    "status": 200,
+    "record": {
+      "id": "pub-001",
+      "kind": "publication",
+      "slug": "cennosti-obrazovaniya",
+      "title": "Ценности образования",
+      "summary": "Учебная заметка о целях и ценностях образования.",
+      "body": "СИНТЕТИЧЕСКИЙ УЧЕБНЫЙ ПРИМЕР. Учебная заметка о целях и ценностях образования. Запись предназначена только для разработки и проверки учебной системы. B",
+      "author": "Учебный редактор",
+      "topics": [
+        "education",
+        "values"
+      ],
+      "status": "published",
+      "created_at": "2026-08-01T09:00:00Z",
+      "updated_at": "2026-09-15T09:00:00Z",
+      "published_at": "2026-09-01T12:00:00Z",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "",
+      "version": 2
+    }
+  },
+  "merge": {
+    "status": 200,
+    "record": {
+      "id": "pub-001",
+      "kind": "publication",
+      "slug": "cennosti-obrazovaniya",
+      "title": "Ценности образования",
+      "summary": "Учебная заметка о целях и ценностях образования.",
+      "body": "СИНТЕТИЧЕСКИЙ УЧЕБНЫЙ ПРИМЕР. Учебная заметка о целях и ценностях образования. Запись предназначена только для разработки и проверки учебной системы. B объединение",
+      "author": "Учебный редактор",
+      "topics": [
+        "education",
+        "values"
+      ],
+      "status": "published",
+      "created_at": "2026-08-01T09:00:00Z",
+      "updated_at": "2026-09-15T09:00:00Z",
+      "published_at": "2026-09-01T12:00:00Z",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "",
+      "version": 3
+    }
+  }
+}

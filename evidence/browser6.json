@@ -1,0 +1,143 @@
+[
+  {
+    "name": "home-320",
+    "ok": true,
+    "width": 320,
+    "scroll": 320
+  },
+  {
+    "name": "materials-320",
+    "ok": true,
+    "width": 320,
+    "scroll": 320
+  },
+  {
+    "name": "events-320",
+    "ok": true,
+    "width": 320,
+    "scroll": 320
+  },
+  {
+    "name": "detail-320",
+    "ok": true,
+    "width": 320,
+    "scroll": 320
+  },
+  {
+    "name": "login-320",
+    "ok": true,
+    "width": 320,
+    "scroll": 320
+  },
+  {
+    "name": "editor-320",
+    "ok": true,
+    "width": 320,
+    "scroll": 320
+  },
+  {
+    "name": "home-768",
+    "ok": true,
+    "width": 768,
+    "scroll": 768
+  },
+  {
+    "name": "materials-768",
+    "ok": true,
+    "width": 768,
+    "scroll": 768
+  },
+  {
+    "name": "events-768",
+    "ok": true,
+    "width": 768,
+    "scroll": 768
+  },
+  {
+    "name": "detail-768",
+    "ok": true,
+    "width": 768,
+    "scroll": 768
+  },
+  {
+    "name": "login-768",
+    "ok": true,
+    "width": 768,
+    "scroll": 768
+  },
+  {
+    "name": "editor-768",
+    "ok": true,
+    "width": 768,
+    "scroll": 768
+  },
+  {
+    "name": "home-1280",
+    "ok": true,
+    "width": 1280,
+    "scroll": 1280
+  },
+  {
+    "name": "materials-1280",
+    "ok": true,
+    "width": 1280,
+    "scroll": 1280
+  },
+  {
+    "name": "events-1280",
+    "ok": true,
+    "width": 1280,
+    "scroll": 1280
+  },
+  {
+    "name": "detail-1280",
+    "ok": true,
+    "width": 1280,
+    "scroll": 1280
+  },
+  {
+    "name": "login-1280",
+    "ok": true,
+    "width": 1280,
+    "scroll": 1280
+  },
+  {
+    "name": "editor-1280",
+    "ok": true,
+    "width": 1280,
+    "scroll": 1280
+  },
+  {
+    "name": "keyboard-search",
+    "ok": true,
+    "sequence": [
+      "Главная",
+      "Об Институте",
+      "Направления",
+      "Материалы",
+      "Мероприятия",
+      "Контакты",
+      "Редактор",
+      "q"
+    ]
+  },
+  {
+    "name": "search-keyboard-submit",
+    "ok": true
+  },
+  {
+    "name": "keyboard-login",
+    "ok": true,
+    "sequence": [
+      "Публичный сайт",
+      "Редактор",
+      "name",
+      "password",
+      "Войти"
+    ]
+  },
+  {
+    "name": "xss-dom",
+    "ok": true
+  }
+]

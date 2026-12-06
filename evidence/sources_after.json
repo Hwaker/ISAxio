@@ -1,0 +1,65 @@
+[
+  {
+    "id": "real-armenian-history",
+    "kind": "news",
+    "slug": "armenian-history",
+    "title": "Конференция «Армяне в истории и культуре России»",
+    "summary": "Институт назван среди организаторов конференции.",
+    "body": "29 марта 2023 года в Государственном университете просвещения состоялась конференция об истории и культуре армян в России. В сообщении АНЦ-АРМЕНИЯ Институт аксиологии назван среди организаторов.",
+    "author": "",
+    "topics": [
+      "history",
+      "society"
+    ],
+    "status": "draft",
+    "created_at": "2026-09-15T09:00:00Z",
+    "updated_at": "2026-09-15T09:00:00Z",
+    "published_at": null,
+    "event_start": null,
+    "event_end": null,
+    "source_url": "https://infoankaspb.wixsite.com/armspb/post/29-3-2023-conf",
+    "version": 1
+  },
+  {
+    "id": "real-traditional-values",
+    "kind": "news",
+    "slug": "traditional-values",
+    "title": "Конференция о традиционных ценностях",
+    "summary": "Институт указан среди организаторов обсуждения традиционных ценностей.",
+    "body": "В сообщении «Новости дня» от 30.03.2023 Институт указан среди организаторов конференции «Традиционные ценности: стратегия цивилизованного возрождения». В публикации также сообщается о презентации книги В. Э. Багдасаряна и архимандрита Сильвестра.",
+    "author": "",
+    "topics": [
+      "values",
+      "society"
+    ],
+    "status": "draft",
+    "created_at": "2026-09-15T09:00:00Z",
+    "updated_at": "2026-09-15T09:00:00Z",
+    "published_at": null,
+    "event_start": null,
+    "event_end": null,
+    "source_url": "https://rusnewsday.ru/index.php/obshchestvo/item/12427-traditsionnye-tsennosti-strategiya-tsivilizovannogo-vozrozhdeniya",
+    "version": 1
+  },
+  {
+    "id": "real-ushinsky",
+    "kind": "news",
+    "slug": "ushinsky",
+    "title": "Круглый стол о наследии К. Д. Ушинского",
+    "summary": "Представители Института вошли в оргкомитет круглого стола.",
+    "body": "В сообщении портала «Православное образование» от 23.05.2023 описан круглый стол о месте К. Д. Ушинского в истории общественной мысли России в Государственном университете просвещения. Представители Института изучения проблем аксиологии вошли в организационный комитет.",
+    "author": "",
+    "topics": [
+      "education",
+      "history"
+    ],
+    "status": "draft",
+    "created_at": "2026-09-15T09:00:00Z",
+    "updated_at": "2026-09-15T09:00:00Z",
+    "published_at": null,
+    "event_start": null,
+    "event_end": null,
+    "source_url": "https://pravobraz.ru/igumen-ioann-rubin-prinyal-uchastie-v-rabote-kruglogo-stola-k-d-ushinskij-v-istorii-obshhestvennoj-mysli-rossii/",
+    "version": 1
+  }
+]

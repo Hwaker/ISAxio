@@ -1,0 +1,484 @@
+{
+  "contract_version": 1,
+  "input": "content_seed.json",
+  "reference_clock": "2026-09-15T09:00:00Z",
+  "description": "Endpoint-independent acceptance vectors. query values are decoded logical parameters; omitted values use documented defaults. ids are ordered projected identifiers, not a required wire field.",
+  "defaults": {
+    "q": "",
+    "kind": null,
+    "topic": null,
+    "page": 1,
+    "page_size": 10
+  },
+  "list_cases": [
+    {
+      "name": "default_page",
+      "query": {},
+      "expected": {
+        "http_status": 200,
+        "total": 12,
+        "ids": [
+          "event-002",
+          "news-001",
+          "pub-007",
+          "news-002",
+          "pub-006",
+          "news-003",
+          "pub-005",
+          "pub-003",
+          "pub-004",
+          "event-001"
+        ]
+      }
+    },
+    {
+      "name": "second_default_page",
+      "query": {
+        "page": 2
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 12,
+        "ids": [
+          "pub-002",
+          "pub-001"
+        ]
+      }
+    },
+    {
+      "name": "all_public",
+      "query": {
+        "page_size": 50
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 12,
+        "ids": [
+          "event-002",
+          "news-001",
+          "pub-007",
+          "news-002",
+          "pub-006",
+          "news-003",
+          "pub-005",
+          "pub-003",
+          "pub-004",
+          "event-001",
+          "pub-002",
+          "pub-001"
+        ]
+      }
+    },
+    {
+      "name": "third_page_size_five",
+      "query": {
+        "page": 3,
+        "page_size": 5
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 12,
+        "ids": [
+          "pub-002",
+          "pub-001"
+        ]
+      }
+    },
+    {
+      "name": "beyond_last_page",
+      "query": {
+        "page": 7,
+        "page_size": 5
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 12,
+        "ids": []
+      }
+    },
+    {
+      "name": "publications",
+      "query": {
+        "kind": "publication",
+        "page_size": 50
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 7,
+        "ids": [
+          "pub-007",
+          "pub-006",
+          "pub-005",
+          "pub-003",
+          "pub-004",
+          "pub-002",
+          "pub-001"
+        ]
+      }
+    },
+    {
+      "name": "news",
+      "query": {
+        "kind": "news",
+        "page_size": 50
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 3,
+        "ids": [
+          "news-001",
+          "news-002",
+          "news-003"
+        ]
+      }
+    },
+    {
+      "name": "events_include_past_event",
+      "query": {
+        "kind": "event",
+        "page_size": 50
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 2,
+        "ids": [
+          "event-002",
+          "event-001"
+        ]
+      }
+    },
+    {
+      "name": "education",
+      "query": {
+        "topic": "education",
+        "page_size": 50
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 6,
+        "ids": [
+          "event-002",
+          "news-001",
+          "pub-007",
+          "pub-005",
+          "pub-004",
+          "pub-001"
+        ]
+      }
+    },
+    {
+      "name": "publication_and_values",
+      "query": {
+        "kind": "publication",
+        "topic": "values",
+        "page_size": 50
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 5,
+        "ids": [
+          "pub-006",
+          "pub-005",
+          "pub-003",
+          "pub-002",
+          "pub-001"
+        ]
+      }
+    },
+    {
+      "name": "filter_before_pagination",
+      "query": {
+        "kind": "publication",
+        "topic": "values",
+        "page": 2,
+        "page_size": 2
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 5,
+        "ids": [
+          "pub-003",
+          "pub-002"
+        ]
+      }
+    },
+    {
+      "name": "yo_and_uppercase",
+      "query": {
+        "q": "ЁЛКА!!!"
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 1,
+        "ids": [
+          "pub-006"
+        ]
+      }
+    },
+    {
+      "name": "yo_normalized",
+      "query": {
+        "q": "елка"
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 1,
+        "ids": [
+          "pub-006"
+        ]
+      }
+    },
+    {
+      "name": "duplicate_query_tokens",
+      "query": {
+        "q": "елка ЕЛКА ёлка"
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 1,
+        "ids": [
+          "pub-006"
+        ]
+      }
+    },
+    {
+      "name": "youth_yo",
+      "query": {
+        "q": "МОЛОДЕЖЬ"
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 1,
+        "ids": [
+          "pub-004"
+        ]
+      }
+    },
+    {
+      "name": "and_across_fields",
+      "query": {
+        "q": "ЭТИКА источниками",
+        "page_size": 50
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 1,
+        "ids": [
+          "pub-005"
+        ]
+      }
+    },
+    {
+      "name": "and_with_kind_and_topic",
+      "query": {
+        "q": "ценности образования",
+        "kind": "event",
+        "topic": "education"
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 1,
+        "ids": [
+          "event-002"
+        ]
+      }
+    },
+    {
+      "name": "exact_token_no_stemming",
+      "query": {
+        "q": "образован"
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 0,
+        "ids": []
+      }
+    },
+    {
+      "name": "empty_tokens",
+      "query": {
+        "q": " … — !!! ",
+        "page_size": 50
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 12,
+        "ids": [
+          "event-002",
+          "news-001",
+          "pub-007",
+          "news-002",
+          "pub-006",
+          "news-003",
+          "pub-005",
+          "pub-003",
+          "pub-004",
+          "event-001",
+          "pub-002",
+          "pub-001"
+        ]
+      }
+    },
+    {
+      "name": "private_draft_absent",
+      "query": {
+        "q": "СКРЫТЫЙЧЕРНОВИК"
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 0,
+        "ids": []
+      }
+    },
+    {
+      "name": "private_archive_absent",
+      "query": {
+        "q": "СКРЫТЫЙАРХИВ"
+      },
+      "expected": {
+        "http_status": 200,
+        "total": 0,
+        "ids": []
+      }
+    },
+    {
+      "name": "invalid_page_zero",
+      "query": {
+        "page": 0
+      },
+      "expected": {
+        "http_status": 400
+      }
+    },
+    {
+      "name": "invalid_negative_page",
+      "query": {
+        "page": -1
+      },
+      "expected": {
+        "http_status": 400
+      }
+    },
+    {
+      "name": "invalid_fractional_page",
+      "query": {
+        "page": 1.5
+      },
+      "expected": {
+        "http_status": 400
+      }
+    },
+    {
+      "name": "invalid_page_size_zero",
+      "query": {
+        "page_size": 0
+      },
+      "expected": {
+        "http_status": 400
+      }
+    },
+    {
+      "name": "invalid_page_size_over_limit",
+      "query": {
+        "page_size": 51
+      },
+      "expected": {
+        "http_status": 400
+      }
+    },
+    {
+      "name": "invalid_kind",
+      "query": {
+        "kind": "article"
+      },
+      "expected": {
+        "http_status": 400
+      }
+    },
+    {
+      "name": "invalid_topic",
+      "query": {
+        "topic": "philosophy"
+      },
+      "expected": {
+        "http_status": 400
+      }
+    }
+  ],
+  "detail_cases": [
+    {
+      "name": "published_detail",
+      "slug": "etika-issledovaniya",
+      "expected": {
+        "http_status": 200,
+        "id": "pub-005",
+        "body_rendering": "literal plain text; the script tag must not execute"
+      }
+    },
+    {
+      "name": "past_event_detail",
+      "slug": "event-cennosti",
+      "expected": {
+        "http_status": 200,
+        "id": "event-002"
+      }
+    },
+    {
+      "name": "draft_detail",
+      "slug": "draft-istorii",
+      "expected": {
+        "http_status": 404
+      }
+    },
+    {
+      "name": "archived_detail",
+      "slug": "archived-cennosti",
+      "expected": {
+        "http_status": 404
+      }
+    },
+    {
+      "name": "missing_detail",
+      "slug": "missing-item",
+      "expected": {
+        "http_status": 404
+      }
+    }
+  ],
+  "public_projection": {
+    "list_fields": [
+      "id",
+      "kind",
+      "slug",
+      "title",
+      "summary",
+      "author",
+      "topics",
+      "published_at",
+      "event_start",
+      "event_end",
+      "source_url"
+    ],
+    "detail_fields": [
+      "id",
+      "kind",
+      "slug",
+      "title",
+      "summary",
+      "body",
+      "author",
+      "topics",
+      "published_at",
+      "event_start",
+      "event_end",
+      "source_url"
+    ],
+    "private_fields": [
+      "created_at",
+      "updated_at",
+      "version",
+      "status"
+    ],
+    "note": "This is a safe example projection. An equivalent documented projection is acceptable; never return private full objects, edit history, authentication or session data."
+  }
+}

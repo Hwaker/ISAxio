@@ -1,0 +1,58 @@
+[
+  {
+    "concept": "a",
+    "restored": "Ценности образования",
+    "steps": 4
+  },
+  {
+    "concept": "b",
+    "restored": "Ценности образования",
+    "steps": 4
+  },
+  {
+    "width": 320,
+    "no_horizontal_scroll": {
+      "home": true,
+      "materials": true,
+      "components": true,
+      "events": true,
+      "login": true,
+      "edit": true
+    }
+  },
+  {
+    "width": 768,
+    "no_horizontal_scroll": {
+      "home": true,
+      "materials": true,
+      "components": true,
+      "events": true,
+      "login": true,
+      "edit": true
+    }
+  },
+  {
+    "width": 1280,
+    "no_horizontal_scroll": {
+      "home": true,
+      "materials": true,
+      "components": true,
+      "events": true,
+      "login": true,
+      "edit": true
+    }
+  },
+  {
+    "200_percent_equivalent_css_width": 640,
+    "no_horizontal_scroll": true
+  },
+  {
+    "keyboard_menu": [
+      "Главная",
+      "Об Институте",
+      "Материалы"
+    ],
+    "focus": "solid",
+    "detail": "Ценности образования"
+  }
+]

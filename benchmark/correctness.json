@@ -1,0 +1,2247 @@
+[
+  {
+    "n": 100,
+    "query": {
+      "q": "ценности",
+      "kind": "publication",
+      "topic": "values",
+      "page": 1,
+      "page_size": 10
+    },
+    "expected": {
+      "total": 8,
+      "public_total": 100,
+      "items": [
+        {
+          "id": "benchmark-000010",
+          "kind": "publication",
+          "slug": "bench-000010-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000022",
+          "kind": "publication",
+          "slug": "bench-000022-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000034",
+          "kind": "publication",
+          "slug": "bench-000034-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000046",
+          "kind": "publication",
+          "slug": "bench-000046-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000058",
+          "kind": "publication",
+          "slug": "bench-000058-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000070",
+          "kind": "publication",
+          "slug": "bench-000070-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000082",
+          "kind": "publication",
+          "slug": "bench-000082-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000094",
+          "kind": "publication",
+          "slug": "bench-000094-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 100,
+    "query": {},
+    "expected": {
+      "total": 100,
+      "public_total": 100,
+      "items": [
+        {
+          "id": "benchmark-000005",
+          "kind": "event",
+          "slug": "bench-000005-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000017",
+          "kind": "event",
+          "slug": "bench-000017-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000029",
+          "kind": "event",
+          "slug": "bench-000029-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000041",
+          "kind": "event",
+          "slug": "bench-000041-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000053",
+          "kind": "event",
+          "slug": "bench-000053-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000065",
+          "kind": "event",
+          "slug": "bench-000065-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000077",
+          "kind": "event",
+          "slug": "bench-000077-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000089",
+          "kind": "event",
+          "slug": "bench-000089-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000006",
+          "kind": "news",
+          "slug": "bench-000006-news-seminar",
+          "title": "Открытый семинар об образовании",
+          "summary": "Учебная новость: образование и общество в программе семинара.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "society"
+          ],
+          "published_at": "2026-09-15T08:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000009",
+          "kind": "publication",
+          "slug": "bench-000009-obrazovanie-voprosy",
+          "title": "Образование: вопросы и ответы",
+          "summary": "Учебная заметка о том, как обсуждать образование.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education"
+          ],
+          "published_at": "2026-09-15T08:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 100,
+    "query": {
+      "q": "неизвестныйтокен"
+    },
+    "expected": {
+      "total": 0,
+      "public_total": 100,
+      "items": [],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 100,
+    "query": {
+      "kind": "event",
+      "topic": "education"
+    },
+    "expected": {
+      "total": 8,
+      "public_total": 100,
+      "items": [
+        {
+          "id": "benchmark-000005",
+          "kind": "event",
+          "slug": "bench-000005-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000017",
+          "kind": "event",
+          "slug": "bench-000017-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000029",
+          "kind": "event",
+          "slug": "bench-000029-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000041",
+          "kind": "event",
+          "slug": "bench-000041-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000053",
+          "kind": "event",
+          "slug": "bench-000053-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000065",
+          "kind": "event",
+          "slug": "bench-000065-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000077",
+          "kind": "event",
+          "slug": "bench-000077-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000089",
+          "kind": "event",
+          "slug": "bench-000089-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 100,
+    "query": {
+      "page": 10
+    },
+    "expected": {
+      "total": 100,
+      "public_total": 100,
+      "items": [
+        {
+          "id": "benchmark-000085",
+          "kind": "publication",
+          "slug": "bench-000085-istoriya-idey",
+          "title": "История ценностных идей",
+          "summary": "Учебный обзор истории идей и культурной памяти.",
+          "author": "Учебный редактор",
+          "topics": [
+            "history",
+            "values"
+          ],
+          "published_at": "2026-09-10T10:00:00+03:00",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000097",
+          "kind": "publication",
+          "slug": "bench-000097-istoriya-idey",
+          "title": "История ценностных идей",
+          "summary": "Учебный обзор истории идей и культурной памяти.",
+          "author": "Учебный редактор",
+          "topics": [
+            "history",
+            "values"
+          ],
+          "published_at": "2026-09-10T10:00:00+03:00",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000010",
+          "kind": "publication",
+          "slug": "bench-000010-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000022",
+          "kind": "publication",
+          "slug": "bench-000022-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000034",
+          "kind": "publication",
+          "slug": "bench-000034-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000046",
+          "kind": "publication",
+          "slug": "bench-000046-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000058",
+          "kind": "publication",
+          "slug": "bench-000058-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000070",
+          "kind": "publication",
+          "slug": "bench-000070-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000082",
+          "kind": "publication",
+          "slug": "bench-000082-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000094",
+          "kind": "publication",
+          "slug": "bench-000094-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 10,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 100,
+    "query": {
+      "page": 11
+    },
+    "expected": {
+      "total": 100,
+      "public_total": 100,
+      "items": [],
+      "page": 11,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 100,
+    "query": {
+      "q": "уникальныймаркер"
+    },
+    "expected": {
+      "total": 1,
+      "public_total": 100,
+      "items": [
+        {
+          "id": "benchmark-000001",
+          "kind": "publication",
+          "slug": "bench-000001-istoriya-idey",
+          "title": "История ценностных идей",
+          "summary": "Учебный обзор истории идей и культурной памяти.",
+          "author": "Учебный редактор",
+          "topics": [
+            "history",
+            "values"
+          ],
+          "published_at": "2026-09-10T10:00:00+03:00",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass",
+    "change": "benchmark-000001"
+  },
+  {
+    "n": 1000,
+    "query": {
+      "q": "ценности",
+      "kind": "publication",
+      "topic": "values",
+      "page": 1,
+      "page_size": 10
+    },
+    "expected": {
+      "total": 83,
+      "public_total": 1000,
+      "items": [
+        {
+          "id": "benchmark-000010",
+          "kind": "publication",
+          "slug": "bench-000010-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000022",
+          "kind": "publication",
+          "slug": "bench-000022-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000034",
+          "kind": "publication",
+          "slug": "bench-000034-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000046",
+          "kind": "publication",
+          "slug": "bench-000046-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000058",
+          "kind": "publication",
+          "slug": "bench-000058-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000070",
+          "kind": "publication",
+          "slug": "bench-000070-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000082",
+          "kind": "publication",
+          "slug": "bench-000082-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000094",
+          "kind": "publication",
+          "slug": "bench-000094-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000106",
+          "kind": "publication",
+          "slug": "bench-000106-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000118",
+          "kind": "publication",
+          "slug": "bench-000118-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 1000,
+    "query": {},
+    "expected": {
+      "total": 1000,
+      "public_total": 1000,
+      "items": [
+        {
+          "id": "benchmark-000005",
+          "kind": "event",
+          "slug": "bench-000005-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000017",
+          "kind": "event",
+          "slug": "bench-000017-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000029",
+          "kind": "event",
+          "slug": "bench-000029-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000041",
+          "kind": "event",
+          "slug": "bench-000041-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000053",
+          "kind": "event",
+          "slug": "bench-000053-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000065",
+          "kind": "event",
+          "slug": "bench-000065-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000077",
+          "kind": "event",
+          "slug": "bench-000077-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000089",
+          "kind": "event",
+          "slug": "bench-000089-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000101",
+          "kind": "event",
+          "slug": "bench-000101-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000113",
+          "kind": "event",
+          "slug": "bench-000113-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 1000,
+    "query": {
+      "q": "неизвестныйтокен"
+    },
+    "expected": {
+      "total": 0,
+      "public_total": 1000,
+      "items": [],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 1000,
+    "query": {
+      "kind": "event",
+      "topic": "education"
+    },
+    "expected": {
+      "total": 83,
+      "public_total": 1000,
+      "items": [
+        {
+          "id": "benchmark-000005",
+          "kind": "event",
+          "slug": "bench-000005-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000017",
+          "kind": "event",
+          "slug": "bench-000017-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000029",
+          "kind": "event",
+          "slug": "bench-000029-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000041",
+          "kind": "event",
+          "slug": "bench-000041-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000053",
+          "kind": "event",
+          "slug": "bench-000053-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000065",
+          "kind": "event",
+          "slug": "bench-000065-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000077",
+          "kind": "event",
+          "slug": "bench-000077-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000089",
+          "kind": "event",
+          "slug": "bench-000089-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000101",
+          "kind": "event",
+          "slug": "bench-000101-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000113",
+          "kind": "event",
+          "slug": "bench-000113-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 1000,
+    "query": {
+      "page": 100
+    },
+    "expected": {
+      "total": 1000,
+      "public_total": 1000,
+      "items": [
+        {
+          "id": "benchmark-000886",
+          "kind": "publication",
+          "slug": "bench-000886-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000898",
+          "kind": "publication",
+          "slug": "bench-000898-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000910",
+          "kind": "publication",
+          "slug": "bench-000910-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000922",
+          "kind": "publication",
+          "slug": "bench-000922-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000934",
+          "kind": "publication",
+          "slug": "bench-000934-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000946",
+          "kind": "publication",
+          "slug": "bench-000946-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000958",
+          "kind": "publication",
+          "slug": "bench-000958-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000970",
+          "kind": "publication",
+          "slug": "bench-000970-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000982",
+          "kind": "publication",
+          "slug": "bench-000982-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000994",
+          "kind": "publication",
+          "slug": "bench-000994-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 100,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 1000,
+    "query": {
+      "page": 101
+    },
+    "expected": {
+      "total": 1000,
+      "public_total": 1000,
+      "items": [],
+      "page": 101,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 1000,
+    "query": {
+      "q": "уникальныймаркер"
+    },
+    "expected": {
+      "total": 1,
+      "public_total": 1000,
+      "items": [
+        {
+          "id": "benchmark-000001",
+          "kind": "publication",
+          "slug": "bench-000001-istoriya-idey",
+          "title": "История ценностных идей",
+          "summary": "Учебный обзор истории идей и культурной памяти.",
+          "author": "Учебный редактор",
+          "topics": [
+            "history",
+            "values"
+          ],
+          "published_at": "2026-09-10T10:00:00+03:00",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass",
+    "change": "benchmark-000001"
+  },
+  {
+    "n": 10000,
+    "query": {
+      "q": "ценности",
+      "kind": "publication",
+      "topic": "values",
+      "page": 1,
+      "page_size": 10
+    },
+    "expected": {
+      "total": 833,
+      "public_total": 10000,
+      "items": [
+        {
+          "id": "benchmark-000010",
+          "kind": "publication",
+          "slug": "bench-000010-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000022",
+          "kind": "publication",
+          "slug": "bench-000022-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000034",
+          "kind": "publication",
+          "slug": "bench-000034-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000046",
+          "kind": "publication",
+          "slug": "bench-000046-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000058",
+          "kind": "publication",
+          "slug": "bench-000058-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000070",
+          "kind": "publication",
+          "slug": "bench-000070-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000082",
+          "kind": "publication",
+          "slug": "bench-000082-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000094",
+          "kind": "publication",
+          "slug": "bench-000094-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000106",
+          "kind": "publication",
+          "slug": "bench-000106-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000118",
+          "kind": "publication",
+          "slug": "bench-000118-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 10000,
+    "query": {},
+    "expected": {
+      "total": 10000,
+      "public_total": 10000,
+      "items": [
+        {
+          "id": "benchmark-000005",
+          "kind": "event",
+          "slug": "bench-000005-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000017",
+          "kind": "event",
+          "slug": "bench-000017-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000029",
+          "kind": "event",
+          "slug": "bench-000029-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000041",
+          "kind": "event",
+          "slug": "bench-000041-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000053",
+          "kind": "event",
+          "slug": "bench-000053-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000065",
+          "kind": "event",
+          "slug": "bench-000065-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000077",
+          "kind": "event",
+          "slug": "bench-000077-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000089",
+          "kind": "event",
+          "slug": "bench-000089-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000101",
+          "kind": "event",
+          "slug": "bench-000101-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000113",
+          "kind": "event",
+          "slug": "bench-000113-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 10000,
+    "query": {
+      "q": "неизвестныйтокен"
+    },
+    "expected": {
+      "total": 0,
+      "public_total": 10000,
+      "items": [],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 10000,
+    "query": {
+      "kind": "event",
+      "topic": "education"
+    },
+    "expected": {
+      "total": 833,
+      "public_total": 10000,
+      "items": [
+        {
+          "id": "benchmark-000005",
+          "kind": "event",
+          "slug": "bench-000005-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000017",
+          "kind": "event",
+          "slug": "bench-000017-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000029",
+          "kind": "event",
+          "slug": "bench-000029-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000041",
+          "kind": "event",
+          "slug": "bench-000041-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000053",
+          "kind": "event",
+          "slug": "bench-000053-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000065",
+          "kind": "event",
+          "slug": "bench-000065-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000077",
+          "kind": "event",
+          "slug": "bench-000077-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000089",
+          "kind": "event",
+          "slug": "bench-000089-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000101",
+          "kind": "event",
+          "slug": "bench-000101-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-000113",
+          "kind": "event",
+          "slug": "bench-000113-event-cennosti",
+          "title": "Семинар «Ценности образования»",
+          "summary": "Учебная встреча: ценности образования и открытое обсуждение.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-15T09:00:00Z",
+          "event_start": "2026-09-01T09:00:00Z",
+          "event_end": "2026-09-01T10:30:00Z",
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 10000,
+    "query": {
+      "page": 1000
+    },
+    "expected": {
+      "total": 10000,
+      "public_total": 10000,
+      "items": [
+        {
+          "id": "benchmark-009886",
+          "kind": "publication",
+          "slug": "bench-009886-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009898",
+          "kind": "publication",
+          "slug": "bench-009898-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009910",
+          "kind": "publication",
+          "slug": "bench-009910-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009922",
+          "kind": "publication",
+          "slug": "bench-009922-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009934",
+          "kind": "publication",
+          "slug": "bench-009934-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009946",
+          "kind": "publication",
+          "slug": "bench-009946-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009958",
+          "kind": "publication",
+          "slug": "bench-009958-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009970",
+          "kind": "publication",
+          "slug": "bench-009970-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009982",
+          "kind": "publication",
+          "slug": "bench-009982-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        },
+        {
+          "id": "benchmark-009994",
+          "kind": "publication",
+          "slug": "bench-009994-cennosti-obrazovaniya",
+          "title": "Ценности образования",
+          "summary": "Учебная заметка о целях и ценностях образования.",
+          "author": "Учебный редактор",
+          "topics": [
+            "education",
+            "values"
+          ],
+          "published_at": "2026-09-01T12:00:00Z",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 1000,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 10000,
+    "query": {
+      "page": 1001
+    },
+    "expected": {
+      "total": 10000,
+      "public_total": 10000,
+      "items": [],
+      "page": 1001,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass"
+  },
+  {
+    "n": 10000,
+    "query": {
+      "q": "уникальныймаркер"
+    },
+    "expected": {
+      "total": 1,
+      "public_total": 10000,
+      "items": [
+        {
+          "id": "benchmark-000001",
+          "kind": "publication",
+          "slug": "bench-000001-istoriya-idey",
+          "title": "История ценностных идей",
+          "summary": "Учебный обзор истории идей и культурной памяти.",
+          "author": "Учебный редактор",
+          "topics": [
+            "history",
+            "values"
+          ],
+          "published_at": "2026-09-10T10:00:00+03:00",
+          "event_start": null,
+          "event_end": null,
+          "source_url": ""
+        }
+      ],
+      "page": 1,
+      "page_size": 10
+    },
+    "A": "pass",
+    "B": "pass",
+    "change": "benchmark-000001"
+  }
+]

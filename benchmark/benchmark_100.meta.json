@@ -1,0 +1,40 @@
+{
+  "contract_version": 1,
+  "synthetic": true,
+  "reference_clock": "2026-09-15T09:00:00Z",
+  "count": 100,
+  "seed": 424242,
+  "public_count": 100,
+  "source_sha256": "6e5a84fbcebe6b76c12ca82f567044c9869f3ea087cd782b230c0881a60f5ccd",
+  "source_record_count": 18,
+  "base_public_count": 12,
+  "base_public_order": [
+    "pub-002",
+    "pub-006",
+    "pub-005",
+    "pub-003",
+    "event-002",
+    "news-001",
+    "event-001",
+    "news-003",
+    "pub-007",
+    "pub-001",
+    "news-002",
+    "pub-004"
+  ],
+  "base_public_multiplicity": {
+    "event-001": 8,
+    "event-002": 8,
+    "news-001": 8,
+    "news-002": 8,
+    "news-003": 8,
+    "pub-001": 8,
+    "pub-002": 9,
+    "pub-003": 9,
+    "pub-004": 8,
+    "pub-005": 9,
+    "pub-006": 9,
+    "pub-007": 8
+  },
+  "sha256": "36a2f9d2e357d238727f69c273d4c91e8110f2b4958c99cccffc5ed381395285"
+}
